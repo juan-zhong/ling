@@ -1,6 +1,6 @@
 # 用安远话学语言学
 
-**网站：** https://juan-zhong.github.io/ayling/
+**网站：** https://juan-zhong.github.io/ling/
 
 ## 许可
 
