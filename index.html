@@ -106,6 +106,7 @@
             .mats .m { font-size: 16px; line-height: 1.7; padding: 5px 0; }
             .mats .m a { color: #222; border-bottom: 1px solid #ccc; }
             .mats .m span { display: inline-block; font-size: 13px; color: #6f6f6f; margin-left: 8px; }
+            .mats .m span.cite { display: block; margin: 2px 0 0; line-height: 1.6; overflow-wrap: anywhere; }
             .week details { margin-top: 6px; }
             .week summary { list-style: none; cursor: pointer; display: inline-block; font-size: 14px; color: #555; letter-spacing: 0.1em; padding: 10px 0; }
             .week summary::-webkit-details-marker { display: none; }
@@ -159,6 +160,15 @@
                 <div class="ses" data-start="2026-12-27T21:00:00+08:00"><span class="d">12/27 周日</span><span class="tm">晚 9:00–10:00</span></div>
                 <div class="ses" data-start="2026-12-30T21:30:00+08:00"><span class="d">12/30 周三</span><span class="tm">晚 9:30–10:30</span></div>
                 <p class="claim">话题认领<b></b></p>
+                <div class="mats">
+                    <p class="mh">学习资料</p>
+                    <p class="m"><a href="https://zhongguoyuyan.cn" target="_blank">中国语言资源保护工程采录展示平台</a><span>各地方言的录音</span></p>
+                    <p class="m"><a href="https://ygdp.yale.edu" target="_blank">耶鲁语法多样性项目</a><span>北美英语的各种说法</span></p>
+                    <p class="m"><a href="https://americanenglishwiley.com" target="_blank">《American English: Dialects and Variation》配套网站</a></p>
+                    <p class="m"><a href="https://www.bilibili.com/video/BV19v411x7g7/?t=345" target="_blank">拉波夫的纽约百货商场实验</a><span>B站 · 英文 · 中英双语字幕 · 5:45开始</span></p>
+                    <p class="m"><a href="https://www.proquest.com/dissertations-theses/acoustic-correlates-gender-presentation-sexuality/docview/3396043321/se-2" target="_blank">Sulkin关于女同性恋的语音特征论文</a><span class="cite">Sulkin, L. (2026). Acoustic Correlates of Gender Presentation and Sexuality (Order No. 32789059). Available from ProQuest Dissertations &amp; Theses Global. (3396043321).</span></p>
+                    <p class="m"><a href="https://www.lsadc.org/guidelines_for_inclusive_language" target="_blank">美国语言学会包容性语言指南</a></p>
+                </div>
                 <details>
                     <summary>本周问题</summary>
                     <ul class="qs">
@@ -455,7 +465,7 @@
                 var live = new Date(next.getAttribute('data-start')).getTime() <= now;
                 if (live) wk.classList.add('live');
                 var note = next.querySelector('em');
-                document.getElementById('nextLabel').textContent = live ? '正在上课' : '下次课';
+                document.getElementById('nextLabel').textContent = live ? '正在上课' : '下一次上课';
                 var dd = document.getElementById('nextVal');
                 dd.textContent = next.querySelector('.d').textContent + '　' + next.querySelector('.tm').textContent;
                 var sub = document.createElement('a');
